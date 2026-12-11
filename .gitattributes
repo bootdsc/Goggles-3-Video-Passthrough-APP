@@ -1,0 +1,7 @@
+*.sh eol=lf
+*.rc eol=lf
+*.c eol=lf
+*.py eol=lf
+*.md eol=lf
+*.cmd eol=crlf
+*.so binary

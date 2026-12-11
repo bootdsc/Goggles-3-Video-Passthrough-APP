@@ -1,0 +1,5 @@
+pull/
+*.orig
+backup/
+shots/
+.goggles_ip
