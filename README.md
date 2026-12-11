@@ -82,3 +82,7 @@ Executables: same flags with `-fPIE -pie` instead of `-fPIC -shared`.
 ## Licence
 
 MIT (see `LICENSE`), except `video-path/include/` (Khronos licence).
+
+## Acknowledgements
+
+Designed by Bootdsc, encabulated by Claude.
